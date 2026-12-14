@@ -8,9 +8,18 @@ import TemplatePickerModal from './components/TemplatePickerModal'
 import Toast from './components/Toast'
 import './App.css'
 
-const APP_VERSION = '1.1.0'
+const APP_VERSION = '1.2.0'
 
 const CHANGELOG = [
+  {
+    version: '1.2.0',
+    date: '2026-12-14',
+    changes: [
+      'Applied Everforest design system — warm, green-based color palette',
+      'Dark mode support (automatically follows system preference)',
+      'Invoice preview stays print-ready with consistent colors',
+    ],
+  },
   {
     version: '1.1.0',
     date: '2026-04-01',

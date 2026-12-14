@@ -40,7 +40,7 @@
 }
 
 .toast-info .toast-icon {
-  background: #4a7faa;
+  background: var(--info);
   color: white;
 }
 

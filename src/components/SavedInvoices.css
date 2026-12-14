@@ -40,7 +40,7 @@
 }
 
 .saved-table tbody tr:hover {
-  background: var(--bg);
+  background: var(--bg-hover);
 }
 
 .saved-actions {
@@ -53,7 +53,7 @@
 }
 
 .saved-actions .btn-icon-danger:hover {
-  background: rgba(196, 75, 75, 0.1);
+  background: var(--danger-tint);
 }
 
 .saved-empty {
