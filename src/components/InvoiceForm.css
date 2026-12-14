@@ -165,7 +165,7 @@
 }
 
 .btn-remove:hover {
-  background: rgba(196, 75, 75, 0.1);
+  background: var(--danger-tint);
 }
 
 .line-items-actions {
@@ -241,7 +241,7 @@
 }
 
 .btn-deleted:hover {
-  background: rgba(196, 75, 75, 0.06);
+  background: var(--danger-tint);
 }
 
 .deleted-items-list {
@@ -297,7 +297,7 @@
 }
 
 .btn-icon-danger:hover {
-  background: rgba(196, 75, 75, 0.1);
+  background: var(--danger-tint);
 }
 
 .confirm-delete-inline {

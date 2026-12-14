@@ -4,6 +4,7 @@
 
 .invoice-preview {
   background: #ffffff;
+  color: #5C6A72;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 48px 40px;
@@ -38,7 +39,7 @@
 
 .company-detail {
   font-size: 0.85rem;
-  color: var(--text-light);
+  color: #829181;
   white-space: pre-line;
 }
 
@@ -51,7 +52,7 @@
   font-weight: 700;
   letter-spacing: 3px;
   margin-bottom: 8px;
-  color: var(--text);
+  color: #5C6A72;
 }
 
 .preview-invoice-info p {
@@ -60,7 +61,7 @@
 }
 
 .info-label {
-  color: var(--text-light);
+  color: #829181;
 }
 
 /* Bill To */
@@ -72,7 +73,7 @@
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--text-light);
+  color: #829181;
   margin-bottom: 6px;
   font-weight: 500;
 }
@@ -84,7 +85,7 @@
 
 .client-address {
   font-size: 0.85rem;
-  color: var(--text-light);
+  color: #829181;
   white-space: pre-line;
 }
 
@@ -96,7 +97,7 @@
 }
 
 .preview-table thead tr {
-  border-bottom: 2px solid var(--text);
+  border-bottom: 2px solid #5C6A72;
 }
 
 .preview-table th {
@@ -108,7 +109,7 @@
 }
 
 .preview-table tbody tr {
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid #BDC3AF;
   break-inside: avoid;
   page-break-inside: avoid;
 }
@@ -155,7 +156,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--text-light);
+  color: #829181;
   padding: 16px 8px 6px;
   border-bottom: none;
 }
@@ -195,7 +196,7 @@
 }
 
 .total-final {
-  border-top: 2px solid var(--text);
+  border-top: 2px solid #5C6A72;
   padding-top: 8px;
   margin-top: 4px;
   font-weight: 700;
@@ -204,7 +205,7 @@
 
 /* Notes */
 .preview-notes {
-  border-top: 1px solid var(--border);
+  border-top: 1px solid #BDC3AF;
   padding-top: 16px;
 }
 
@@ -212,13 +213,13 @@
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--text-light);
+  color: #829181;
   margin-bottom: 6px;
   font-weight: 500;
 }
 
 .preview-notes p {
   font-size: 0.85rem;
-  color: var(--text-light);
+  color: #829181;
   white-space: pre-line;
 }

@@ -48,7 +48,7 @@
 }
 
 .chip-remove:hover {
-  background: rgba(196, 75, 75, 0.1);
+  background: var(--danger-tint);
 }
 
 .category-add {
@@ -132,6 +132,7 @@
 .btn-icon-danger:hover {
   color: var(--danger-hover);
   border-color: var(--danger);
+  background: var(--danger-tint);
 }
 
 @media (max-width: 768px) {
